@@ -1,0 +1,22 @@
+header{
+    .bigBox{
+        width: 95%;
+        margin: auto;
+        .logo{
+            width: 20%;
+            img{
+                width: 100%;
+            }
+        }
+        ul{
+            li{
+                a{
+                    text-decoration: none;
+                    padding: 20px 15px;
+                    color: black;
+                }
+            }
+        }
+    }
+}
+// Header end
